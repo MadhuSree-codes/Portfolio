@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">Portfolio <span>.</span></a>
+        <!--Responsive toggle using checkbox-->
+         <input type="checkbox" id="menu-toggle">
+         <label for="menu-toggle" class="menu-icon"><i class="fa fa-bars"></i></label>
+        <ul class="nav-links">
+            <a href="#home"><li class="home">home</li></a>
+            <a href="#about"><li>about</li></a>
+            <a href="#skills"><li>skills</li></a>
+            <a href="#education"><li>education</li></a>
+            <a href="#projects"><li>projects</li></a>
+            <a href="#contact" ><li>contact</li></a>
+        </ul>
+    </nav>
+    <!--home section-->
+    <section id="home">
+       <div class="row">
+        <div class="home-cont">
+        <h1>Hi, I'm <span>Madhu Sree</span></h1>
+        <h4>Computer Science Student</h4>
+        <a href="madhusree resume.docx"><button class="btn">Downdload Resume</button></a>
+        </div>
+        <div class="home-img">
+            <img src="profile.jpeg" alt="" class="profile-img">
+        </div>
+        </div>
+    </section>
+
+    <!--about section-->
+    <section id="about">
+         <div class="about-img">
+            <img src="profile-removebg-preview.png" alt="" width="200px" class="about-profile">
+         </div>
+         <div class="about-cont">
+            <h1>About Me</h1>
+            <p>Hello, I’m Madhu Sree, a Computer Science student at Anantha Lakshmi Institute of Technology and Sciences. I have learned HTML, CSS, Java and C  and 
+               I am currently preparing for job opportunities at companies like Infosys and TCS, where I aim to apply my technical knowledge and problem-solving skills.</p>
+            <a href="madhusree resume.docx"><button class="btn">Resume</button></a>
+
+         </div>
+    </section>
+
+    <!--skills section-->
+  <section id="skills">
+  <h1>My <span>Skills</span></h1>
+  <ul class="skills-list">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Java</li>
+    <li>JavaScript</li>
+    <li>SQL</li>
+    <li>JDBC</li>
+  </ul>
+</section>
+<!--education section-->
+ <section id="education">
+  <h1>my <span>education</span></h1>
+  <div class="edu-row">
+    <div class="edu-col">
+      <h2>b.tech in computer science</h2>
+      <p>anantha lakshmi institute of technology and sciences</p>
+      <p>2022 - present</p>
+    </div>
+    <div class="edu-col">
+      <h2>intermediate (mpc)</h2>
+      <p>Master Junior Collage</p>
+      <p>2020 - 2022</p>
+    </div>
+    <div class="edu-col">
+      <h2>ssc</h2>
+      <p>Zphs School</p>
+      <p>2019 - 2020</p>
+    </div>
+  </div>
+</section>
+
+<!--my projects-->
+<section id="projects">
+  <h1>my <span>projects</span></h1>
+  <div class="project-row">
+    <div class="project-col">
+      <h2>portfolio website</h2>
+      <p>this is my personal portfolio website designed using html and css</p>
+    </div>
+    <div class="project-col">
+      <h2>E-commerse Fruits website</h2>
+      <a href="https://685137c54d2d8200e53f6d6c--rainbow-cassata-8b164c.netlify.app/" target="_blank" class="project-link">View Project</a>
+      <p>this is my e-commerse website using html and css</p>
+    </div>
+    
+  </div>
+</section>
+
+<!--contact-->
+<section id="contact">
+  <div class="contact-left">
+    <h1>contact me</h1>
+    <p>Email: madhusreekadiri00@gmail.com </p>
+    <p>Phone:  9014933903</p>
+    <a href="mailto:someone@example.com">Send email</a>
+  </div>
+
+  <div class="contact-right">
+    <form action="form-output.html" id="contactform">
+      <input type="text" placeholder="your name">
+      <input type="email" placeholder="your email">
+      <textarea placeholder="your message"></textarea>
+      <button class="btn">submit</button>
+    </form>
+  </div>
+</section>
+  
+
+</body>
+</html>
